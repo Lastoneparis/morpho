@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Morpho — Your screen. Alive.</title>
+<meta name="description" content="Morpho is the iOS 26 widget studio Widgetsmith never dared to build. Liquid Glass, a real color studio, and live shared widgets for couples and roommates.">
+<style>
+  :root { --base:#08080f; --blue:#4b9eff; --violet:#9b6fff; --teal:#00d2c8; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:var(--base); color:#fff; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; line-height:1.5; -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:880px; margin:0 auto; padding:0 24px; }
+  header { text-align:center; padding:90px 24px 60px; position:relative; overflow:hidden; }
+  header::before { content:""; position:absolute; inset:-40% -10% auto; height:380px; background:radial-gradient(circle at 30% 20%, rgba(75,158,255,.35), transparent 60%), radial-gradient(circle at 80% 30%, rgba(155,111,255,.35), transparent 60%); filter:blur(20px); z-index:0; }
+  header > * { position:relative; z-index:1; }
+  .logo { width:96px; height:96px; border-radius:24px; margin:0 auto 22px; background:linear-gradient(135deg,var(--blue),var(--violet),var(--teal)); box-shadow:0 20px 60px rgba(155,111,255,.4); display:flex; align-items:center; justify-content:center; font-size:52px; }
+  h1 { font-size:clamp(34px,7vw,56px); font-weight:900; letter-spacing:-1px; }
+  .tag { font-size:20px; color:#b9b9c9; margin-top:10px; }
+  .grad { background:linear-gradient(90deg,var(--blue),var(--violet),var(--teal)); -webkit-background-clip:text; background-clip:text; color:transparent; }
+  .cta { display:inline-block; margin-top:34px; padding:15px 30px; border-radius:16px; background:linear-gradient(90deg,var(--blue),var(--violet)); color:#fff; text-decoration:none; font-weight:700; box-shadow:0 12px 30px rgba(75,158,255,.4); }
+  section { padding:54px 0; border-top:1px solid rgba(255,255,255,.07); }
+  h2 { font-size:30px; font-weight:800; margin-bottom:26px; letter-spacing:-.5px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:18px; }
+  .card { background:rgba(255,255,255,.045); border:1px solid rgba(255,255,255,.1); border-radius:20px; padding:22px; }
+  .card h3 { font-size:18px; margin-bottom:8px; }
+  .card p { color:#b9b9c9; font-size:15px; }
+  .emoji { font-size:28px; display:block; margin-bottom:10px; }
+  footer { text-align:center; padding:50px 24px; color:#777; font-size:14px; }
+  footer a { color:var(--blue); text-decoration:none; margin:0 10px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">🦋</div>
+  <h1>Your screen. <span class="grad">Alive.</span></h1>
+  <p class="tag">The widget studio Widgetsmith never dared to build.</p>
+  <a class="cta" href="#">Download on the App Store</a>
+</header>
+<div class="wrap">
+  <section>
+    <h2>Why Morpho</h2>
+    <div class="grid">
+      <div class="card"><span class="emoji">🎨</span><h3>A real Color Studio</h3><p>500+ curated swatches, an HSB wheel, hex entry, and palettes pulled from your photos.</p></div>
+      <div class="card"><span class="emoji">💎</span><h3>Liquid Glass — first</h3><p>The first app to lean fully into iOS 26's new material, on every widget.</p></div>
+      <div class="card"><span class="emoji">🔗</span><h3>Live shared widgets</h3><p>Your mood and lists, live on someone else's Home Screen. No app to open.</p></div>
+      <div class="card"><span class="emoji">🎛️</span><h3>Control Center</h3><p>Change your whole theme, mood, or focus in a single tap.</p></div>
+      <div class="card"><span class="emoji">⚡️</span><h3>Interactive</h3><p>Tap to check a list or change a mood right inside the widget.</p></div>
+      <div class="card"><span class="emoji">🌍</span><h3>34 languages</h3><p>Fully localized, right-to-left ready, on iPhone and iPad.</p></div>
+    </div>
+  </section>
+  <section>
+    <h2>Made for the people you love</h2>
+    <p style="color:#b9b9c9;font-size:17px;max-width:640px">Couples, roommates and best friends share a single canvas — a mood, a grocery list, a countdown — and it stays in sync on both Home Screens, all day, without anyone opening a thing.</p>
+  </section>
+</div>
+<footer>
+  <p>© 2026 Morpho</p>
+  <p style="margin-top:8px"><a href="support.html">Support</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></p>
+</footer>
+</body>
+</html>
